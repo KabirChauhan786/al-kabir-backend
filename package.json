@@ -1,0 +1,21 @@
+{
+  "name": "al-kabir-backend",
+  "version": "1.0.0",
+  "description": "AL KABIR — order database, admin dashboard, email/SMS notifications, and storefront server.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.0.0",
+    "dotenv": "^16.0.0",
+    "express": "^4.19.0",
+    "nodemailer": "^6.9.0",
+    "razorpay": "^2.9.0",
+    "twilio": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

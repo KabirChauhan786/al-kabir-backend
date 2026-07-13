@@ -1,0 +1,8 @@
+node_modules/
+.env
+db/alkabir.db
+db/alkabir.db-journal
+db/alkabir.db-wal
+db/alkabir.db-shm
+.DS_Store
+npm-debug.log
